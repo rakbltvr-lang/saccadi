@@ -1,0 +1,82 @@
+{
+  "display_information": {
+    "name": "Saccadi",
+    "description": "Drives the Claude Code sessions on your own computer"
+  },
+  "features": {
+    "app_home": {
+      "home_tab_enabled": true,
+      "messages_tab_enabled": false
+    },
+    "bot_user": {
+      "display_name": "Saccadi",
+      "always_online": false
+    },
+    "slash_commands": [
+      {
+        "command": "/cc",
+        "description": "Manage your sessions",
+        "usage_hint": "new | status | sessions | stop | model | diff | pc | help",
+        "should_escape": false
+      }
+    ],
+    "shortcuts": [
+      {
+        "name": "New session",
+        "type": "global",
+        "callback_id": "new_session",
+        "description": "Open a session in one of your projects"
+      },
+      {
+        "name": "Send to Claude",
+        "type": "message",
+        "callback_id": "send_to_claude",
+        "description": "Hand this message to an open session, with a note if you like"
+      }
+    ]
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "bookmarks:write",
+        "channels:history",
+        "channels:join",
+        "channels:manage",
+        "channels:read",
+        "chat:write",
+        "chat:write.public",
+        "commands",
+        "files:read",
+        "files:write",
+        "groups:history",
+        "groups:read",
+        "groups:write",
+        "pins:write",
+        "reactions:read",
+        "reactions:write",
+        "team:read",
+        "users:read"
+      ],
+      "user": [
+        "todos:read",
+        "todos:write"
+      ]
+    }
+  },
+  "settings": {
+    "event_subscriptions": {
+      "bot_events": [
+        "app_home_opened",
+        "message.groups",
+        "reaction_added"
+      ]
+    },
+    "interactivity": {
+      "is_enabled": true
+    },
+    "app_level_token_rotation_enabled": false,
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": true,
+    "token_rotation_enabled": false
+  }
+}

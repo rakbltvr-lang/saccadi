@@ -1,0 +1,19 @@
+name: Feature request
+description: Something you would like to do from Slack
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do, and what stops you now?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
+  - type: textarea
+    id: safety
+    attributes:
+      label: Does it let Claude or Slack do more than today?
+      description: If yes, who could misuse it, and should it be off by default?

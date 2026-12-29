@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Saccadi">
+  <rect width="128" height="128" rx="30" fill="#143c3a"/>
+  <path d="M29 80C38 34 78 28 93 62" fill="none" stroke="#f4ead7" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="29" cy="82" r="10" fill="#f4ead7"/>
+  <circle cx="95" cy="82" r="17" fill="#ff8a4c"/>
+</svg>

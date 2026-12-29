@@ -1,0 +1,13 @@
+.env
+.env.*
+*.env
+*.db*
+__pycache__/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+.claude/.cc-writes/
+.claude/settings.local.json
+.claude/worktrees/

@@ -1,0 +1,15 @@
+[Unit]
+Description=Saccadi, a bridge between Slack and Claude Code
+After=network-online.target
+
+[Service]
+# A user unit started at boot gets only the system folders; claude and saccadi are here.
+Environment="PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart="%h/.local/bin/saccadi"
+# Only the bridge gets the stop signal; it ends its own children and reports what is lost.
+KillMode=mixed
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
